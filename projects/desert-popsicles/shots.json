@@ -1,0 +1,3042 @@
+{
+  "fps": 30,
+  "width": 720,
+  "height": 960,
+  "cast": {
+    "hero": {
+      "skin": "#f4c89b",
+      "hair": {
+        "style": "beanie",
+        "color": "#d8a832"
+      },
+      "scarf": "#f6ecd8",
+      "outfit": {
+        "torso": {
+          "kind": "varsity",
+          "color": "#2268a8",
+          "strip": "#f8f2e4",
+          "trim": "#242830"
+        },
+        "sleeves": {
+          "color": "#2268a8",
+          "length": 0.9,
+          "cuff": "#f4ecd8"
+        },
+        "legs": {
+          "color": "#26344a",
+          "length": 1.0,
+          "shoes": "#f0ece4"
+        }
+      }
+    },
+    "rival": {
+      "skin": "#dfa97e",
+      "hair": {
+        "style": "spikyTop",
+        "color": "#261c16"
+      },
+      "scarf": "#c8241c",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#d8a428",
+          "trim": "#d8a83c"
+        },
+        "sleeves": {
+          "color": "#d8a428",
+          "length": 0.85,
+          "cuff": "#d8a83c"
+        },
+        "legs": {
+          "color": "#38322c",
+          "length": 1.0,
+          "shoes": "#261c16"
+        }
+      }
+    },
+    "guard": {
+      "skin": "#d49a6e",
+      "hair": {
+        "style": "beanie",
+        "color": "#b48232"
+      },
+      "scarf": "#8c2018",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#b88a28",
+          "trim": "#c89a38"
+        },
+        "sleeves": {
+          "color": "#b88a28",
+          "length": 0.8
+        },
+        "legs": {
+          "color": "#3c3028",
+          "length": 1.0,
+          "shoes": "#281e18"
+        }
+      }
+    },
+    "elder": {
+      "skin": "#e6b88e",
+      "hair": {
+        "style": "curly",
+        "color": "#ece8e0"
+      },
+      "scarf": "#9c6e38",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#e8d6a8",
+          "trim": "#cca048"
+        },
+        "sleeves": {
+          "color": "#e8d6a8",
+          "length": 0.9,
+          "cuff": "#b48838"
+        },
+        "legs": {
+          "color": "#342d26",
+          "length": 1.0,
+          "shoes": "#241d18"
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "01_egyptDesert",
+      "frames": 131,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 6,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            },
+            {
+              "clip": "shrugOut",
+              "at": 65
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.2,
+              6.2,
+              17.5
+            ],
+            "target": [
+              0.0,
+              4.4,
+              -2.0
+            ]
+          },
+          {
+            "f": 131,
+            "pos": [
+              -1.2,
+              4.6,
+              11.4
+            ],
+            "target": [
+              0.0,
+              3.5,
+              2.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02_egyptDesert",
+      "frames": 119,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.0,
+            0.6,
+            1.8
+          ],
+          "start": 8
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 119,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 4,
+            "f1": 48,
+            "ampDeg": [
+              1.2,
+              0.9
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "shocked",
+          "seed": 714
+        }
+      ]
+    },
+    {
+      "id": "03_egyptDesert",
+      "frames": 71,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 71,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04_egyptDesert",
+      "frames": 115,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 115,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05_egyptDesert",
+      "frames": 110,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 110,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 110,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06_egyptDesert",
+      "frames": 97,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              17,
+              25
+            ],
+            [
+              26,
+              34
+            ],
+            [
+              35,
+              41
+            ],
+            [
+              42,
+              47
+            ],
+            [
+              48,
+              55
+            ],
+            [
+              56,
+              66
+            ],
+            [
+              67,
+              78
+            ],
+            [
+              79,
+              94
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 97,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07_egyptDesert",
+      "frames": 138,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 138,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "08_egyptDesert",
+      "frames": 146,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 146,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 146,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09_egyptDesert",
+      "frames": 119,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 119,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10_egyptDesert",
+      "frames": 85,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              17
+            ],
+            [
+              18,
+              26
+            ],
+            [
+              27,
+              35
+            ],
+            [
+              36,
+              45
+            ],
+            [
+              46,
+              53
+            ],
+            [
+              54,
+              62
+            ],
+            [
+              63,
+              69
+            ],
+            [
+              70,
+              83
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 85,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11_egyptDesert",
+      "frames": 34,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 34,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 34,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12_egyptDesert",
+      "frames": 133,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 133,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "13_egyptDesert",
+      "frames": 102,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.0,
+            0.6,
+            1.8
+          ],
+          "start": 8
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 102,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "14_egyptDesert",
+      "frames": 116,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 116,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 116,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "15_egyptDesert",
+      "frames": 111,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            1.2
+          ],
+          "yaw": 14,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "propDrop": {
+            "dropAt": 26,
+            "vx": 2.1,
+            "vz": 3.0,
+            "vy": 5.2,
+            "bounces": 2,
+            "landY": 0.0,
+            "wallZ": 5.6
+          },
+          "clips": [
+            {
+              "clip": "tripFall",
+              "at": 20
+            },
+            {
+              "clip": "panicFlail",
+              "at": 30
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.2,
+            0.2
+          ],
+          "yaw": -42,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "wishShiver",
+              "at": 26
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.6,
+            0.3,
+            3.0
+          ],
+          "start": 44
+        }
+      ],
+      "camera": {
+        "fov": 49,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              3.8,
+              4.8,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.2,
+              1.6
+            ]
+          },
+          {
+            "f": 111,
+            "pos": [
+              3.0,
+              2.4,
+              9.2
+            ],
+            "target": [
+              1.0,
+              1.2,
+              3.2
+            ],
+            "ease": "easeOutCubic"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 42,
+            "f1": 64,
+            "ampDeg": [
+              1.3,
+              1.0
+            ],
+            "mode": "random"
+          }
+        ]
+      }
+    },
+    {
+      "id": "16_egyptDesert",
+      "frames": 111,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            2.0
+          ],
+          "standY": 0.0,
+          "yaw": 12,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.8,
+            1.6
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 15
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                -0.8,
+                0,
+                2.0
+              ],
+              "size": [
+                2.6,
+                2.0,
+                2.6
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.4,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.4,
+              3.6,
+              1.8
+            ]
+          },
+          {
+            "f": 111,
+            "pos": [
+              -0.6,
+              5.2,
+              10.4
+            ],
+            "target": [
+              0.2,
+              4.2,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17_egyptDesert",
+      "frames": 120,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              17,
+              26
+            ],
+            [
+              27,
+              34
+            ],
+            [
+              35,
+              42
+            ],
+            [
+              43,
+              52
+            ],
+            [
+              53,
+              59
+            ],
+            [
+              60,
+              67
+            ],
+            [
+              68,
+              79
+            ],
+            [
+              80,
+              91
+            ],
+            [
+              92,
+              97
+            ],
+            [
+              97,
+              105
+            ],
+            [
+              106,
+              118
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 120,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18_egyptDesert",
+      "frames": 147,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 147,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.85,
+          "spears": 0.15,
+          "mood": "smile",
+          "seed": 730
+        }
+      ]
+    },
+    {
+      "id": "19_egyptDesert",
+      "frames": 108,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 108,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20_egyptDesert",
+      "frames": 228,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "quarry"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            3.2
+          ],
+          "standY": 2.0,
+          "yaw": 0,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "popsicle",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            -3.4,
+            2.4
+          ],
+          "yaw": 36,
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "glee"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.4,
+            2.4
+          ],
+          "yaw": -36,
+          "prop": "staff",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 8
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "popsicle",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                0.0,
+                0,
+                3.2
+              ],
+              "size": [
+                2.8,
+                2.0,
+                2.8
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 52,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              5.4,
+              13.5
+            ],
+            "target": [
+              0.0,
+              4.6,
+              2.4
+            ]
+          },
+          {
+            "f": 228,
+            "pos": [
+              0.0,
+              8.6,
+              21.5
+            ],
+            "target": [
+              0.0,
+              5.2,
+              -2.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 34,
+          "area": [
+            -11.5,
+            -5.5,
+            11.5,
+            1.0
+          ],
+          "facing": 0,
+          "cheer": 0.9,
+          "spears": 0.25,
+          "seed": 523
+        }
+      ]
+    }
+  ]
+}
